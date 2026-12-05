@@ -6,7 +6,10 @@
 // The picture is a one-page newspaper for Saturday, 5 December 2026: 12 stories
 // from around the globe, as first reported that day. It names its day twice —
 // in the red dateline and in the footer — so the judge can tell which day it
-// sums up. Verified: two runs write byte-identical output
+// sums up. The 12 stories fall into six groups — Politics, Tech,
+// War & Security, Climate & Society, Economy and Sport — each with its
+// own colour and hand-drawn icon, so the day's shape is visible at a glance.
+// Verified: two runs write byte-identical output
 // (sha256 7897f5b7fb25f6128f28dd90fc71f68df254eb12f094bf509d8fdb5ad21b8e7b).
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
